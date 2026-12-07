@@ -1,0 +1,24 @@
+{
+  "name": "epam_practice",
+  "version": "1.0.0",
+  "description": "EPAM handson preparation",
+  "keywords": [
+    "EPAM",
+    "prep"
+  ],
+  "homepage": "https://github.com/chsohil/EPAM-Prep#readme",
+  "bugs": {
+    "url": "https://github.com/chsohil/EPAM-Prep/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chsohil/EPAM-Prep.git"
+  },
+  "license": "ISC",
+  "author": "Sohil",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
